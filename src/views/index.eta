@@ -1,16 +1,142 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>UNIX COURSE PROJECT</title>
-    <link rel="stylesheet" href="./style.css" />
-    <link rel="icon" href="./favicon.ico" type="image/x-icon" />
-  </head>
-  <body>
-    <main>
-      <h1>UNIX COURSE PROJECT :}</h1>
-    </main>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taste — Restaurant Recommendation | NNU Unix Course Project</title>
+  <meta name="description" content="Find your next favorite restaurant. A recommendation system built as an NNU Unix course project." />
+  <meta name="theme-color" content="#120d0a" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="/" aria-label="Taste home">
+        <span class="brand__prompt" aria-hidden="true">$</span>
+        <span class="brand__text">taste</span>
+      </a>
+
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="/" class="is-active" aria-current="page">Home</a></li>
+        <li><a href="/restaurants">Restaurants</a></li>
+        <li><a href="/recommend">Recommend</a></li>
+        <li><a href="/team">Team</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container">
+      <div class="hero__content">
+        <p class="eyebrow">
+          <span class="eyebrow__dot"></span>
+          🍽️ NNU · Unix Course Project
+        </p>
+        <h1 class="hero__title">
+          Find your next<br />
+          <span class="accent">favorite restaurant.</span>
+        </h1>
+        <p class="hero__lead">
+          Tell us your cuisine, budget, and dietary needs — we'll
+          recommend the best matches near you. Built as a Unix course project.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="/recommend">
+            Get a recommendation
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="btn btn--ghost" href="/restaurants">Browse all</a>
+        </div>
+
+        <div class="cravings">
+          <span class="cravings__label">Craving:</span>
+          <a class="craving-chip" href="/restaurants?cuisine=Italian">🍕 Pizza</a>
+          <a class="craving-chip" href="/restaurants?cuisine=Middle Eastern">🥙 Shawarma</a>
+          <a class="craving-chip" href="/restaurants?cuisine=Japanese">🍣 Sushi</a>
+          <a class="craving-chip" href="/restaurants?dietary=vegan">🥗 Vegan</a>
+          <a class="craving-chip" href="/restaurants?cuisine=Desserts">🍰 Desserts</a>
+        </div>
+      </div>
+ 
+    </section>
+
+    <section class="section container">
+      <div class="stats">
+        <div class="stat">
+          <div class="stat__num" id="stat-restaurants">12</div>
+          <div class="stat__label">Restaurants</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num" id="stat-cuisines">10</div>
+          <div class="stat__label">Cuisines</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num" id="stat-neighborhoods">4</div>
+          <div class="stat__label">Neighborhoods</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num" id="stat-rating">4.5</div>
+          <div class="stat__label">Avg. rating</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <header class="section__header">
+          <h2 class="section__title">How it works</h2>
+          <p class="section__lead">Three steps to your next meal.</p>
+        </header>
+
+        <div class="steps">
+          <article class="step">
+            <div class="step__num">01</div>
+            <h3 class="step__title">Tell us your preferences</h3>
+            <p class="step__text">Cuisine, budget, dietary needs, neighborhood — pick what matters.</p>
+          </article>
+          <article class="step">
+            <div class="step__num">02</div>
+            <h3 class="step__title">We match and rank</h3>
+            <p class="step__text">Our scoring algorithm weighs every criterion and ranks the closest matches.</p>
+          </article>
+          <article class="step">
+            <div class="step__num">03</div>
+            <h3 class="step__title">You enjoy the meal</h3>
+            <p class="step__text">Get the top 3 recommendations with reasons, then head out.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <header class="section__header">
+        <h2 class="section__title">Featured restaurants</h2>
+        <p class="section__lead">Top-rated picks from our collection.</p>
+      </header>
+      <div class="restaurant-grid" id="featured-restaurants"></div>
+      <p class="team-more">
+        <a class="btn btn--ghost" href="/restaurants">See all restaurants →</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© <span id="year"></span> NNU Unix Course Project</p>
+      <p class="muted">
+        By Aziz Mazouz Jaber &amp; Zaid Wael Mustafa ·
+        <a class="site-footer__link" href="https://github.com/kemzops/unix-course-project" target="_blank" rel="noopener noreferrer">Source</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
 </html>

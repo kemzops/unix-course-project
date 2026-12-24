@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurants — NNU Unix Course Project</title>
+  <meta name="description" content="Browse all restaurants in our collection." />
+  <meta name="theme-color" content="#0b0f14" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="/" aria-label="Home">
+        <span class="brand__prompt" aria-hidden="true">$</span>
+        <span class="brand__text">recommend</span>
+      </a>
+
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/restaurants" class="is-active" aria-current="page">Restaurants</a></li>
+        <li><a href="/recommend">Recommend</a></li>
+        <li><a href="/team">Team</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="section container">
+      <header class="section__header">
+        <p class="eyebrow">
+          <span class="eyebrow__dot"></span>
+          All restaurants
+        </p>
+        <h1 class="section__title">Browse</h1>
+        <p class="section__lead">Filter by cuisine, price, or neighborhood.</p>
+      </header>
+
+      <div class="filters">
+        <div class="filter-group">
+          <label for="filter-cuisine" class="filter-group__label">Cuisine</label>
+          <select id="filter-cuisine" class="filter-group__select">
+            <option value="">All cuisines</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-price" class="filter-group__label">Price</label>
+          <select id="filter-price" class="filter-group__select">
+            <option value="">Any price</option>
+            <option value="1">$ (Budget)</option>
+            <option value="2">$$ (Moderate)</option>
+            <option value="3">$$$ (Upscale)</option>
+            <option value="4">$$$$ (Fine dining)</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-neighborhood" class="filter-group__label">Neighborhood</label>
+          <select id="filter-neighborhood" class="filter-group__select">
+            <option value="">Anywhere</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-dietary" class="filter-group__label">Dietary</label>
+          <select id="filter-dietary" class="filter-group__select">
+            <option value="">Any</option>
+            <option value="halal">Halal</option>
+            <option value="vegetarian">Vegetarian</option>
+            <option value="vegan">Vegan</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="results-count" id="results-count"></p>
+
+      <div class="restaurant-grid" id="restaurant-list"></div>
+
+      <p class="empty-state" id="empty-state" hidden>
+        No restaurants match your filters. Try removing one.
+      </p>
+
+      <p class="team-more">
+        <a class="btn btn--ghost" href="/recommend">Get a recommendation →</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© <span id="year"></span> NNU Unix Course Project</p>
+      <p class="muted">
+        By Aziz Mazouz Jaber &amp; Zaid Wael Mustafa ·
+        <a class="site-footer__link" href="https://github.com/kemzops/unix-course-project" target="_blank" rel="noopener noreferrer">Source</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

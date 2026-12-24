@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team — NNU Unix Course Project</title>
+  <meta name="description" content="Meet the team behind the Restaurant Recommendation System." />
+  <meta name="theme-color" content="#0b0f14" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="/" aria-label="Home">
+        <span class="brand__prompt" aria-hidden="true">$</span>
+        <span class="brand__text">recommend</span>
+      </a>
+
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/restaurants">Restaurants</a></li>
+        <li><a href="/recommend">Recommend</a></li>
+        <li><a href="/team" class="is-active" aria-current="page">Team</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="section container">
+      <header class="section__header">
+        <p class="eyebrow">
+          <span class="eyebrow__dot"></span>
+          NNU · Unix Course Project
+        </p>
+        <h1 class="section__title">Meet the team</h1>
+        <p class="section__lead">Two students, one restaurant recommendation system.</p>
+      </header>
+
+      <div class="team-grid">
+        <article class="team-card">
+          <div class="team-card__avatar" aria-hidden="true">AJ</div>
+          <div class="team-card__body">
+            <h3 class="team-card__name">Aziz Mazouz Jaber</h3>
+            <p class="team-card__role">Project Member</p>
+            <div class="team-card__links">
+              <a class="team-card__link" href="https://github.com/kemzops" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a class="team-card__link" href="https://azizjaber.me/" target="_blank" rel="noopener noreferrer">azizjaber.me ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="team-card">
+          <div class="team-card__avatar" aria-hidden="true">ZM</div>
+          <div class="team-card__body">
+            <h3 class="team-card__name">Zaid Wael Mustafa</h3>
+            <p class="team-card__role">Project Member</p>
+            <div class="team-card__links">
+              <a class="team-card__link" href="https://github.com/zaid-mustafa-expert" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="team-more">
+        <a class="btn btn--ghost" href="https://github.com/kemzops/unix-course-project" target="_blank" rel="noopener noreferrer">
+          View source on GitHub ↗
+        </a>
+      </p>
+
+      <p class="team-more">
+        <a class="btn btn--ghost" href="/">← Back to home</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© <span id="year"></span> NNU Unix Course Project</p>
+      <p class="muted">
+        By Aziz Mazouz Jaber &amp; Zaid Wael Mustafa ·
+        <a class="site-footer__link" href="https://github.com/kemzops/unix-course-project" target="_blank" rel="noopener noreferrer">Source</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

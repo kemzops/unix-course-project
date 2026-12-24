@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recommend — NNU Unix Course Project</title>
+  <meta name="description" content="Get a personalized restaurant recommendation." />
+  <meta name="theme-color" content="#0b0f14" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="/" aria-label="Home">
+        <span class="brand__prompt" aria-hidden="true">$</span>
+        <span class="brand__text">recommend</span>
+      </a>
+
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/restaurants">Restaurants</a></li>
+        <li><a href="/recommend" class="is-active" aria-current="page">Recommend</a></li>
+        <li><a href="/team">Team</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="section container">
+      <header class="section__header">
+        <p class="eyebrow">
+          <span class="eyebrow__dot"></span>
+          Personalized
+        </p>
+        <h1 class="section__title">Get a recommendation</h1>
+        <p class="section__lead">Answer a few questions and we'll pick the best 3 for you.</p>
+      </header>
+
+      <form class="quiz" id="quiz-form">
+        <div class="quiz-question">
+          <h3 class="quiz-question__title">1. What cuisine are you in the mood for?</h3>
+          <div class="quiz-options" id="quiz-cuisines"></div>
+        </div>
+
+        <div class="quiz-question">
+          <h3 class="quiz-question__title">2. What's your budget?</h3>
+          <div class="quiz-options quiz-options--radios">
+            <label class="quiz-option">
+              <input type="radio" name="budget" value="1" />
+              <span class="quiz-option__body">
+                <strong>$</strong> Budget
+              </span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="budget" value="2" />
+              <span class="quiz-option__body">
+                <strong>$$</strong> Moderate
+              </span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="budget" value="3" />
+              <span class="quiz-option__body">
+                <strong>$$$</strong> Upscale
+              </span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="budget" value="4" />
+              <span class="quiz-option__body">
+                <strong>$$$$</strong> Fine dining
+              </span>
+            </label>
+            <label class="quiz-option">
+              <input type="radio" name="budget" value="" checked />
+              <span class="quiz-option__body">No preference</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="quiz-question">
+          <h3 class="quiz-question__title">3. Any dietary needs?</h3>
+          <div class="quiz-options quiz-options--radios">
+            <label class="quiz-option">
+              <input type="checkbox" name="dietary" value="halal" />
+              <span class="quiz-option__body">Halal</span>
+            </label>
+            <label class="quiz-option">
+              <input type="checkbox" name="dietary" value="vegetarian" />
+              <span class="quiz-option__body">Vegetarian</span>
+            </label>
+            <label class="quiz-option">
+              <input type="checkbox" name="dietary" value="vegan" />
+              <span class="quiz-option__body">Vegan</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="quiz-question">
+          <h3 class="quiz-question__title">4. Where are you?</h3>
+          <div class="quiz-options">
+            <label for="quiz-neighborhood" class="filter-group__label" style="display:none">Neighborhood</label>
+            <select id="quiz-neighborhood" class="filter-group__select">
+              <option value="">Anywhere</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn--primary">
+            Find my match
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </form>
+
+      <section class="quiz-results" id="quiz-results" hidden>
+        <header class="section__header" style="margin-top: 48px;">
+          <h2 class="section__title">Your top 3 matches</h2>
+          <p class="section__lead" id="quiz-reason"></p>
+        </header>
+        <div class="restaurant-grid" id="quiz-results-list"></div>
+        <p class="empty-state" id="quiz-empty" hidden>
+          No restaurants match your criteria. Try adjusting your preferences.
+        </p>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© <span id="year"></span> NNU Unix Course Project</p>
+      <p class="muted">
+        By Aziz Mazouz Jaber &amp; Zaid Wael Mustafa ·
+        <a class="site-footer__link" href="https://github.com/kemzops/unix-course-project" target="_blank" rel="noopener noreferrer">Source</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
