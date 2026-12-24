@@ -1,7 +1,7 @@
 {
   "name": "unix-course-project",
   "version": "0.0.1",
-  "description": "NNU Unix Course Project",
+  "description": "NNU Unix Course Project - Word Synonym Finder",
   "homepage": "https://github.com/kemzops/unix-course-project#readme",
   "bugs": {
     "url": "https://github.com/kemzops/unix-course-project/issues"

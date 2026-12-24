@@ -1,16 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>UNIX COURSE PROJECT</title>
-    <link rel="stylesheet" href="./style.css" />
-    <link rel="icon" href="./favicon.ico" type="image/x-icon" />
-  </head>
-  <body>
-    <main>
-      <h1>UNIX COURSE PROJECT :}</h1>
-    </main>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word Synonym Finder — Unix Course Project</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="/" class="brand">
+        <span class="brand__prompt">$</span>
+        <span class="brand__text">synonym-finder</span>
+      </a>
+      <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="/" class="is-active">Search</a></li>
+        <li><a href="/words">Database</a></li>
+        <li><a href="/team">Team</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">
+          <span class="eyebrow__dot"></span>
+          Word &amp; Synonym Database
+        </p>
+        <h1 class="hero__title">Find the right word, <span class="accent">instantly.</span></h1>
+        <p class="hero__lead">
+          Enter any word from our database and get its complete list of synonyms.
+        </p>
+
+        <form id="synonym-form" class="word-form" autocomplete="off">
+          <label for="word-input" class="sr-only">Enter a word</label>
+          <input
+            id="word-input"
+            name="word"
+            type="text"
+            class="word-input"
+            placeholder="Type a word (e.g., happy, fast, smart)..."
+            maxlength="40"
+            required
+          />
+          <button type="submit" class="btn btn--primary">Find Synonyms</button>
+        </form>
+
+        <div class="cravings">
+          <span class="cravings__label">Try:</span>
+          <button type="button" class="craving-chip" data-word="happy">happy</button>
+          <button type="button" class="craving-chip" data-word="fast">fast</button>
+          <button type="button" class="craving-chip" data-word="smart">smart</button>
+          <button type="button" class="craving-chip" data-word="beautiful">beautiful</button>
+          <button type="button" class="craving-chip" data-word="important">important</button>
+        </div>
+      </div>
+
+      <div class="terminal">
+        <div class="terminal__bar">
+          <span class="dot dot--red"></span>
+          <span class="dot dot--yellow"></span>
+          <span class="dot dot--green"></span>
+          <span class="terminal__title">synonym-finder — output</span>
+        </div>
+        <pre class="terminal__body" id="terminal-demo"></pre>
+      </div>
+    </section>
+
+    <section class="section" id="results-section">
+      <div id="synonym-results" class="results-box" hidden>
+        <div class="results-box__header">
+          <h2 id="results-title" class="section__title">Synonyms</h2>
+          <span id="results-category" class="badge"></span>
+        </div>
+        <div id="synonyms-list" class="synonym-grid"></div>
+        <p id="results-message" class="muted"></p>
+      </div>
+
+      <div id="results-empty" class="empty-state" hidden>
+        No synonyms found for this word. Try another word or check the Database page.
+      </div>
+
+      <div id="results-error" class="empty-state" hidden>
+        Could not reach the server. Please try again.
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>NNU Unix Course Project — <span id="year"></span></p>
+      <a class="site-footer__link" href="/team">Team</a>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
 </html>

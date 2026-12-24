@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Words Database — Synonym Finder</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="/" class="brand">
+        <span class="brand__prompt">$</span>
+        <span class="brand__text">synonym-finder</span>
+      </a>
+      <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="/">Search</a></li>
+        <li><a href="/words" class="is-active">Database</a></li>
+        <li><a href="/team">Team</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="section">
+      <div class="section__header">
+        <h1 class="section__title">Words &amp; Synonyms Database</h1>
+        <p class="section__lead">All words currently stored in the database.</p>
+      </div>
+
+      <div class="word-list">
+        <% it.words.forEach((item) => { %>
+          <article class="word-card">
+            <header class="word-card__header">
+              <h3 class="word-card__word"><%= item.word %></h3>
+              <span class="badge"><%= item.category %></span>
+            </header>
+            <div class="restaurant-card__badges">
+              <% item.synonyms.forEach((syn) => { %>
+                <span class="badge"><%= syn %></span>
+              <% }) %>
+            </div>
+          </article>
+        <% }) %>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>NNU Unix Course Project — <span id="year"></span></p>
+      <a class="site-footer__link" href="/team">Team</a>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
